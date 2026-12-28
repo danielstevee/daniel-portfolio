@@ -112,10 +112,10 @@ function Contact() {
                 <a href="#" className="text-white/50 transition-colors hover:text-white">
                   <i className="bi bi-youtube"></i>
                 </a>
-                <a href="#" className="text-white/50 transition-colors hover:text-white">
+                <a href="https://www.instagram.com/stvn.daniell" className="text-white/50 transition-colors hover:text-white">
                   <i className="bi bi-instagram"></i>
                 </a>
-                <a href="#" className="text-white/50 transition-colors hover:text-white">
+                <a href="https://www.linkedin.com/in/daniel-steven-setywan-868594448/" className="text-white/50 transition-colors hover:text-white">
                   <i className="bi bi-linkedin"></i>
                 </a>
               </div>

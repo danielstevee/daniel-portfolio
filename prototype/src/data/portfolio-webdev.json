@@ -295,5 +295,67 @@
       "demo": "",
       "github": "https://github.com/danielstevee/odin-recipes"
     }
+  },
+  {
+    "id": 13,
+    "title": "Katalog Mitra Mulia Teknik Surabaya",
+    "cover": "src/assets/images/MMT/heroo.png",
+    "images": [
+      "src/assets/images/MMT/heroo.png",
+      "src/assets/images/MMT/pengenalan.png",
+      "src/assets/images/MMT/produk.png",
+      "src/assets/images/MMT/detailproduk.png", 
+      "src/assets/images/MMT/rating.png",
+      "src/assets/images/MMT/dashboard.png",
+      "src/assets/images/MMT/dashboard-ringakasan.png"
+      
+    ],
+    "video": "https://youtu.be/T3RcDNkdcmM",
+    "desc": "Katalog Mitra Mulia Teknik Surabaya merupakan platform katalog berbasis web yang terintegrasi dengan AI chatbot RAG dan analisis data.",
+    "longDesc": "Katalog Mitra Mulia Teknik Surabaya adalah platform katalog produk berbasis web yang dilengkapi AI chatbot berbasis RAG (Retrieval-Augmented Generation) untuk membantu pencarian informasi produk secara cerdas, serta model untuk analisis data dan pengelolaan produk secara terpusat.",
+    "tech": [
+      "React",
+      "TanStack",
+      "Express",
+      "Supabase",
+      "OpenSearch",
+      "Gemini",
+      "Joi",
+      "Railway",
+      "Vercel"
+    ],
+    "links": {
+      "demo": "https://mitramuliatekniksurabaya.vercel.app/",
+      "github": "https://github.com/danielstevee/Katalog-Digital-Mitra-Mulia-Teknik"
+    }
+  },
+  {
+    "id": 14,
+    "title": "Inlife Web Sales & E-voting (Telkomsel)",
+    "cover": "src/assets/images/inlife/vote1.png",
+    "images": [
+      "src/assets/images/inlife/vote1.png",
+      "src/assets/images/inlife/vote2.png",
+      "src/assets/images/inlife/vote3.png",
+      "src/assets/images/inlife/vote4.png", 
+      "src/assets/images/inlife/vote5.png", 
+      "src/assets/images/inlife/vote6.png"
+      
+    ],
+    "video": "https://youtu.be/0ozvSUX_guc",
+    "desc": "InLife Telkomsel merupakan platform web sales dan e-voting untuk penjualan kuota, hak suara, serta tiket event.",
+    "longDesc": "InLife Telkomsel adalah platform berbasis web yang menggabungkan sistem penjualan dan e-voting. Melalui platform ini, pengguna dapat membeli kuota, membeli hak suara untuk voting tim terbaik, serta membeli tiket untuk menonton event secara online.",
+    "tech": [
+      "React",
+      "Vite",
+      "TailwindCSS",
+      "Express",
+      "Supabase",
+      "Vercel"
+    ],
+    "links": {
+      "demo": "https://inlife-voting-rouge.vercel.app/",
+      "github": "https://github.com/danielstevee/inlife-voting"
+    }
   }
 ]

@@ -4,7 +4,8 @@
     "title": "Aplikasi Memasak",
     "cover": "src/assets/images/plant.png",
     "images": [
-      "src/assets/images/plant.png"
+      "src/assets/images/plant.png",
+      "src/assets/images/cookk2.jpeg"
     ],
     "video": "",
     "desc": "Desain aplikasi modern dan intuitif untuk menjelajahi tutorial memasak dengan antarmuka yang bersih.",

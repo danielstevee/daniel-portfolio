@@ -1,4 +1,14 @@
 [
+      {
+    "img": "src/assets/certificates/thumbnails/Belajar_fundamental_backend_dengan_javascript_page-0001.jpg",
+    "title": "Belajar Fundamental Backend dengan JavaScript",
+    "desc": "Dicoding Indonesia - 10 Desember 2026. Membangun RESTful API dengan Hapi Plugin, Joi, PostgreSQL (Amazon RDS), Auth, RabbitMQ (Amazon MQ), Amazon S3, dan Redis (ElastiCache)."
+  },
+    {
+    "img": "src/assets/certificates/thumbnails/Belajar-backend-pemula-dengan-javasripct_page-0001.jpg",
+    "title": "Belajar Backend Pemula dengan JavaScript",
+    "desc": "Dicoding Indonesia - 13 November 2026. Membangun RESTful API sederhana menggunakan Node.js dan framework Hapi, deploy ke Amazon EC2, serta pengujian otomatis dengan Postman."
+  },
   {
     "img": "src/assets/certificates/thumbnails/Fundamental_page-0001.jpg",
     "title": "Belajar Fundamental Aplikasi Web dengan React",
