@@ -1,5 +1,10 @@
 [
   {
+    "img": "src/assets/certificates/thumbnails/Fundamental_page-0001.jpg",
+    "title": "Belajar Fundamental Aplikasi Web dengan React",
+    "desc": "Dicoding Indonesia - 02 November 2026. Membangun aplikasi web React dengan validasi props (PropTypes), React Router, component lifecycle, Context, dan Hooks."
+  },
+  {
     "img": "src/assets/certificates/thumbnails/Belajar-Membuat-Aplikasi-Dengan-React-Sertifikat.png",
     "title": "Belajar Membuat Aplikasi Web dengan React",
     "desc": "Dicoding Indonesia - 05 Oktober 2026. Membangun aplikasi web React dengan komponen reusable, stateful component, dan controlled component."
